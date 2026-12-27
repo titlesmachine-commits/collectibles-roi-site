@@ -1,54 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Collectibles ROI</title>
-    <link rel="icon" href="favicon.png" type="image/png" />
-    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header>
-      <p class="muted">Machine Creations</p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collectibles ROI — Track cost, value, and profit for every collectible</title>
+<meta name="description" content="Collectibles ROI is a private iOS and Android ledger for cards, coins, comics, vinyl, and any other collectible. Track what you paid, what you estimate it is worth, and what it sold for. No ads.">
+<link rel="canonical" href="https://collectiblesroi.com/">
+<meta name="theme-color" content="#071020">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Collectibles ROI">
+<meta property="og:title" content="Collectibles ROI — Track cost, value, and profit for every collectible">
+<meta property="og:description" content="A private ledger for what a collection cost, what you estimate it is worth, and what it sold for.">
+<meta property="og:url" content="https://collectiblesroi.com/">
+<meta property="og:image" content="https://collectiblesroi.com/assets/feature-graphic-1024x500.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Collectibles ROI: Track cost, value, and profit for every collectible you own.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Collectibles ROI — Track cost, value, and profit for every collectible">
+<meta name="twitter:description" content="A private ledger for what a collection cost, what you estimate it is worth, and what it sold for.">
+<meta name="twitter:image" content="https://collectiblesroi.com/assets/feature-graphic-1024x500.png">
+
+<link rel="preload" href="assets/fonts/Poppins-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Collectibles ROI","applicationCategory":"FinanceApplication","operatingSystem":"iOS, Android","description":"Track cost, value, and profit for every collectible you own.","url":"https://collectiblesroi.com/","image":"https://collectiblesroi.com/assets/icon-512.png","author":{"@type":"Organization","name":"Machine Creations"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" width="34" height="34" alt="">Collectibles ROI</a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-s" href="#features">Features</a>
+      <a class="hide-s" href="#screens">Screenshots</a>
+      <a href="#plans">Plans</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-art">
+      <img src="assets/icon-512.png" width="340" height="340" alt="Collectibles ROI app icon: a graded baseball card, silver coin, vinyl record, blue gem, and rising green bars" fetchpriority="high">
+    </div>
+    <div>
       <h1>Collectibles ROI</h1>
-      <p>
-        A private recordkeeping app for what a collection cost, what the owner
-        estimates it is worth, and what it sold for.
-      </p>
-      <nav>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="support.html">Support</a>
-        <a href="account-deletion.html">Account deletion</a>
-      </nav>
-    </header>
-    <main>
-      <h2>What the app does</h2>
-      <p>
-        Collectibles ROI is a guest-first ledger. Records are stored on the
-        device in an encrypted local database. You can use the app without an
-        account.
-      </p>
-      <p>
-        Optional cloud sync uses Supabase when a project is configured and
-        Premium is active. Optional subscriptions are sold through the App Store
-        or Google Play and managed with RevenueCat. The app shows the store’s
-        localized price. It does not invent a purchase.
-      </p>
-      <h2>What the app does not do</h2>
-      <ul>
-        <li>It does not buy, sell, or appraise collectibles.</li>
-        <li>It is not financial, tax, or legal advice.</li>
-        <li>It is not directed at children under 13.</li>
+      <span class="bar" aria-hidden="true"></span>
+      <p class="tag">Track cost, value, and profit for every collectible you own.</p>
+
+      <div class="stores">
+        <span class="store is-soon" role="img" aria-label="App Store — coming soon"><small>Coming soon</small><b>App Store</b></span>
+        <span class="store is-soon" role="img" aria-label="Google Play — coming soon"><small>Coming soon</small><b>Google Play</b></span>
+      </div>
+
+      <ul class="trust">
+        <li>Works without an account</li>
+        <li>No ads</li>
+        <li>Records stay on your device</li>
       </ul>
-      <p>
-        Support:
-        <a href="mailto:support@collectiblesroi.com">support@collectiblesroi.com</a>
-      </p>
-    </main>
-    <footer>
-      <p>© 2026 Machine Creations</p>
-    </footer>
-  </body>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">What it does</span>
+      <h2>Your whole collection, in one ledger.</h2>
+      <p class="lead">Collectibles ROI is for iOS and Android and supports every collectible type. Keep what you paid, your own current estimate, and what a sale actually returned.</p>
+    </div>
+
+    <article class="feat">
+      <div>
+        <span class="eyebrow">Dashboard <span class="pill free">Free</span></span>
+        <h3>See the collection at a glance.</h3>
+        <p>The dashboard adds up market value, cost basis, realized and unrealized results, and ROI from the records on this device.</p>
+        <ul class="ticks">
+          <li>Collection market value, cost basis, and ROI</li>
+          <li>Realized profit from completed sales</li>
+          <li>Unrealized gain on items still on hand</li>
+          <li>Shortcuts into inventory, sales, grading, and reports</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="assets/shots/01-dashboard-540.webp" width="540" height="1169" loading="lazy" alt="Dashboard showing collection market value, ROI, cost basis, and realized profit"></div>
+        <div class="phone"><img src="assets/shots/09-reports-540.webp" width="540" height="1169" loading="lazy" alt="Analytics and charts summary with period and category filters"></div>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div>
+        <span class="eyebrow">Photo inventory <span class="pill free">Free</span></span>
+        <h3>Find any item by photo, grade, or storage.</h3>
+        <p>Search cards, coins, comics, vinyl, pins, and custom categories. Each item can keep photos, a storage location, and your current valuation.</p>
+        <ul class="ticks">
+          <li>Unlimited items and sales</li>
+          <li>Photo inventory with cost basis, estimate, and ROI</li>
+          <li>Search, category filters, slabs, and storage location</li>
+          <li>Capped photos on the free plan</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="assets/shots/02-inventory-540.webp" width="540" height="1169" loading="lazy" alt="Photo inventory list with comics, cards, pins, coins, and vinyl"></div>
+        <div class="phone"><img src="assets/shots/03-card-detail-540.webp" width="540" height="1169" loading="lazy" alt="Trading card detail with photo, valuation history, and card fields"></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div>
+        <span class="eyebrow">Category details <span class="pill free">Free</span></span>
+        <h3>Keep the fields that belong to each collectible.</h3>
+        <p>Starter templates cover trading cards, coins, comics, and vinyl. Each item keeps the details that matter for that category, plus your own notes.</p>
+        <ul class="ticks">
+          <li>Card set, number, grader, and grade</li>
+          <li>Coin year, mint mark, metal, and certification number</li>
+          <li>Comic publisher, issue, and page quality</li>
+          <li>Vinyl artist, pressing, format, and media grade</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="assets/shots/04-coin-fields-540.webp" width="540" height="1169" loading="lazy" alt="Coin category fields for year, mint mark, metal, grade, and certification number"></div>
+        <div class="phone"><img src="assets/shots/03-card-fields-540.webp" width="540" height="1169" loading="lazy" alt="Trading card category fields for set, card number, grader, and grade"></div>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div>
+        <span class="eyebrow">Custom categories <span class="pill free">Free</span></span>
+        <h3>Add the categories your collection actually uses.</h3>
+        <p>Start from a template or create a named category with a description and your own fields. Campaign buttons, gems, or anything else can sit beside the starter types.</p>
+        <ul class="ticks">
+          <li>Custom category name and description</li>
+          <li>Custom fields for the details you track</li>
+          <li>Reorder categories as the collection grows</li>
+          <li>Works for every collectible type</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="assets/shots/05-categories-540.webp" width="540" height="1169" loading="lazy" alt="Categories list with starter templates and a Campaign buttons custom category"></div>
+        <div class="phone"><img src="assets/shots/15-pin-detail-540.webp" width="540" height="1169" loading="lazy" alt="Campaign buttons custom category item with photo, description, and storage location"></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div>
+        <span class="eyebrow">Sales and profit <span class="pill free">Free</span></span>
+        <h3>Know what a sale really returned.</h3>
+        <p>Record a sale with the channel, fees, and shipping. Collectibles ROI snapshots the sold cost basis and shows net proceeds, gain, ROI, and margin.</p>
+        <ul class="ticks">
+          <li>Unlimited sales, gifts, losses, and other dispositions</li>
+          <li>Platform fees and shipping on every sale</li>
+          <li>Gross proceeds, net proceeds, and realized profit</li>
+          <li>Search and filter sales by date, profit, or channel</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="assets/shots/06-sales-540.webp" width="540" height="1169" loading="lazy" alt="Sales list with net proceeds and realized gain"></div>
+        <div class="phone"><img src="assets/shots/07-sale-detail-540.webp" width="540" height="1169" loading="lazy" alt="Sale detail with fees, shipping, net proceeds, and ROI"></div>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div>
+        <span class="eyebrow">Value history <span class="pill">Current value free</span> <span class="pill pro">Full history Premium</span></span>
+        <h3>Keep the estimates you actually used.</h3>
+        <p>Enter a manual valuation with a source note. Current value follows the latest estimate. Full valuation history and value-over-time charts are Premium.</p>
+        <ul class="ticks">
+          <li>Current valuations on the free plan</li>
+          <li>Source notes such as sold listings or a dealer offer</li>
+          <li>Full value history for each item</li>
+          <li>Value-over-time charts in reports</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="assets/shots/08-value-history-540.webp" width="540" height="1169" loading="lazy" alt="Valuation history with dates, amounts, and source notes"></div>
+        <div class="phone"><img src="assets/shots/09b-reports-charts-540.webp" width="540" height="1169" loading="lazy" alt="Reports showing cumulative realized profit and value over time"></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div>
+        <span class="eyebrow">Premium tools <span class="pill pro">Premium</span></span>
+        <h3>Track grading, lots, and the longer record.</h3>
+        <p>Premium adds the tools collectors use when a submission, a binder lot, or a full history matters.</p>
+        <ul class="ticks">
+          <li>Grading submission tracker with fees, status, and fee allocation</li>
+          <li>Lots and bundle cost allocation across member items</li>
+          <li>Cloud backup and multi-device sync</li>
+          <li>PDF report exports and unlimited photos and receipt attachments</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="assets/shots/11b-grading-detail-540.webp" width="540" height="1169" loading="lazy" alt="SGC grading submission with shipped status, fees, and fee allocation"></div>
+        <div class="phone"><img src="assets/shots/12b-lot-detail-540.webp" width="540" height="1169" loading="lazy" alt="Lot detail showing all-in cost allocated across two cards"></div>
+      </div>
+    </article>
+
+    <div class="mini">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+        <h3>AI Coaching export <span class="pill pro">Premium</span></h3>
+        <p>Build a PDF or text report on this device and upload it to an AI chat of your choice. Financial figures stay off unless you turn them on. Private details such as storage locations and certificate numbers stay off unless you turn those on too. The app does not send the file to an AI service.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+        <h3>CSV export <span class="pill free">Free</span></h3>
+        <p>Export your own ledger as CSV at any time. PDF report packets are Premium. Exports are files you choose to share.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="screens" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Screenshots</span>
+      <h2>A look inside.</h2>
+      <p class="lead">Real screens from the app, shown with sample data.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="gal-wrap">
+      <div class="gal" id="gal" tabindex="0" aria-label="App screenshots, scroll sideways">
+        <figure><div class="phone"><img src="assets/shots/01-dashboard-540.webp" width="540" height="1169" loading="lazy" alt="Dashboard"></div><figcaption><b>Dashboard</b>Market value, ROI, and cost basis</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/02-inventory-540.webp" width="540" height="1169" loading="lazy" alt="Photo inventory"></div><figcaption><b>Photo inventory</b>Cards, coins, comics, vinyl, and pins</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/03-card-detail-540.webp" width="540" height="1169" loading="lazy" alt="Card detail"></div><figcaption><b>Card detail</b>Set, number, photos, and valuation</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/04-coin-detail-540.webp" width="540" height="1169" loading="lazy" alt="Coin detail"></div><figcaption><b>Coin detail</b>Grade, certification, and valuation</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/13-comic-fields-540.webp" width="540" height="1169" loading="lazy" alt="Comic category fields"></div><figcaption><b>Comic fields</b>Publisher, issue, and page quality</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/14-vinyl-fields-540.webp" width="540" height="1169" loading="lazy" alt="Vinyl category fields"></div><figcaption><b>Vinyl fields</b>Artist, pressing, and grades</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/15-pin-detail-540.webp" width="540" height="1169" loading="lazy" alt="Custom category button"></div><figcaption><b>Custom category</b>Campaign buttons with your own fields</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/05-categories-540.webp" width="540" height="1169" loading="lazy" alt="Custom categories"></div><figcaption><b>Custom categories</b>Templates plus your own types</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/06-sales-540.webp" width="540" height="1169" loading="lazy" alt="Sales"></div><figcaption><b>Sales</b>Net proceeds and realized profit</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/07-sale-detail-540.webp" width="540" height="1169" loading="lazy" alt="Sale detail"></div><figcaption><b>Sale detail</b>Fees, shipping, and margin</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/08-value-history-540.webp" width="540" height="1169" loading="lazy" alt="Value history"></div><figcaption><b>Value history</b>Manual estimates with source notes</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/09b-reports-charts-540.webp" width="540" height="1169" loading="lazy" alt="Value charts"></div><figcaption><b>Value charts</b>Realized profit and value over time</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/10-ai-coaching-540.webp" width="540" height="1169" loading="lazy" alt="AI Coaching export"></div><figcaption><b>AI Coaching export</b>A report you can upload yourself</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/11b-grading-detail-540.webp" width="540" height="1169" loading="lazy" alt="Grading tracker"></div><figcaption><b>Grading tracker</b>Status, fees, and fee allocation</figcaption></figure>
+        <figure><div class="phone"><img src="assets/shots/12b-lot-detail-540.webp" width="540" height="1169" loading="lazy" alt="Lots"></div><figcaption><b>Lots</b>Bundle cost allocated across items</figcaption></figure>
+      </div>
+      <div class="arrows"><button type="button" id="prev" aria-label="Previous screenshots">&larr;</button><button type="button" id="next" aria-label="Next screenshots">&rarr;</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Plans</span>
+      <h2>Free to start. Upgrade when you want more.</h2>
+      <p class="lead">Collectibles ROI works without an account. Premium is an optional subscription, billed monthly or yearly.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="price">$0</p>
+        <p class="for">Everything you need to start a private ledger.</p>
+        <ul class="ticks">
+          <li>Unlimited items and sales</li>
+          <li>Custom categories and custom fields</li>
+          <li>Basic dashboard and current valuations</li>
+          <li>Capped photos</li>
+          <li>CSV export</li>
+        </ul>
+      </div>
+      <div class="plan best">
+        <span class="badge">Premium</span>
+        <h3>Premium</h3>
+        <p class="price">$29.99 / year</p>
+        <p class="for">or $3.99 per month. The store shows the localized price before you buy.</p>
+        <ul class="ticks">
+          <li>Cloud backup and multi-device sync</li>
+          <li>Grading submission tracker</li>
+          <li>Lots and bundle cost allocation</li>
+          <li>Full value history and value-over-time charts</li>
+          <li>PDF report exports</li>
+          <li>Unlimited photos and receipt attachments</li>
+          <li>AI Coaching export</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">The App Store and Google Play listings are coming soon. Subscriptions renew automatically until you cancel in your store account. See the <a href="terms.html">Terms</a> for details.</p>
+  </div>
+</section>
+
+<section id="privacy" class="dark">
+  <div class="wrap priv">
+    <div>
+      <span class="eyebrow">Privacy</span>
+      <h2>Your collection is your business.</h2>
+      <p class="lead">Collectibles ROI keeps the ledger on your device. You can use it as a guest, with no ads. Optional cloud sync is a Premium feature you turn on.</p>
+      <a class="btn" href="privacy.html">Read the privacy policy</a>
+    </div>
+    <ul>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Records stay in an encrypted local database unless you choose to sync</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>No account required to keep a guest ledger</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><path d="M3 3l18 18"/></svg><span>No ads and no advertising SDKs</span></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/icon-192.png" width="34" height="34" alt="">Collectibles ROI</a>
+      <p style="margin-top:12px;max-width:34ch">Track cost, value, and profit for every collectible you own.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="account-deletion.html">Account deletion</a>
+      <a href="mailto:support@collectiblesroi.com">support@collectiblesroi.com</a>
+    </nav>
+    <small>&copy; 2026 Machine Creations. Collectibles ROI is not affiliated with Apple, Google, or any grading service.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var g=document.getElementById('gal');
+  function go(d){g.scrollBy({left:d*(g.clientWidth*0.7),behavior:'smooth'})}
+  var p=document.getElementById('prev'),n=document.getElementById('next');
+  if(g&&p&&n){p.addEventListener('click',function(){go(-1)});n.addEventListener('click',function(){go(1)})}
+})();
+</script>
+</body>
 </html>
